@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy birthday</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="page1" class="page active">
+        <h1>Ерекше жанға</h1>
+        <div class="gift-container" onclick="nextPage(2)">
+            <div class="tap-me">Мені бас!</div>
+            <div class="gift-icon">🎁</div>
+        </div>
+    </div>
+
+    <div id="page2" class="page">
+        <div class="card">
+            <div class="snowman">⛄</div>
+            <h2></h2>
+            <button onclick="nextPage(3)">Ашып көр</button>
+        </div>
+    </div>
+
+    <div id="page3" class="page">
+        <div class="card grid-page">
+            <h2>Тек саған...</h2>
+           
+            <div class="hearts-grid">
+                <div class="heart-card" onclick="reveal(this, 'Туған')">❤️</div>
+                <div class="heart-card" onclick="reveal(this, 'Күнің')">❤️</div>
+                <div class="heart-card" onclick="reveal(this, 'Құтты')">❤️</div>
+                <div class="heart-card" onclick="reveal(this, 'Болсын')">❤️</div>
+                <div class="heart-card" onclick="reveal(this, ' Айдана🎁')">❤️</div>
+            </div>
+            <button id="finalBtn" style="display:none;" onclick="nextPage(4)">Next ➔</button>
+        </div>
+    </div>
+
+    <div id="page4" class="page">
+        <div class="card">
+            <h2>Құттдықтау</h2>
+            <div class="cake-img">❤️❤️❤️</div>
+            <div class="final-letter">
+                <p>Ай нұрынан жаралған сұлулығың,
+                 Даналықпен ұштасқан ұлылығың.
+                Туған күнің құтты боп, Айдана қыз,
+                Арта берсін өмірде жылылығың..</p>
+                <p>Саған тілейтінім: тағдырыңның баристасы өзің бол, өміріңнің дәмін өзің қалағандай етіп жаса. Армандарың биік, мақсаттарың айқын болсын. Биылғы жыл сен үшін жаңа мүмкіндіктер мен ұмытылмас сезімдер жылы болсын</p>
+                <p></p>
+                <p>Осы жылы армандарыңның орындалуына тілектеспін. ❤️</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
